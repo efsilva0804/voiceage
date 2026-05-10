@@ -1,0 +1,8 @@
+{
+  "name": "Voxa - Assistente Pessoal por Voz",
+  "description": "Um app pessoal inteligente onde o usuário organiza rotina e finanças apenas falando, de forma natural, rápida e moderna.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
